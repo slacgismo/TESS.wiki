@@ -1,4 +1,5 @@
 On this page: 
-* [What is TESS?](What-is-TESS)
-* [History of TESS](History)
-* [What problem does TESS solve?](What-problem-does-TESS-solve)
+* [What is TESS?](#what-is-TESS)
+* [History of TESS](#history-of-TESS)
+* [What problem does TESS solve?](#what-problem-does-TESS-solve)
+
