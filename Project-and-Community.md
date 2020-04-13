@@ -30,7 +30,7 @@ We keep a strict 1:1 correspondence between commits and issues. Our commit messa
 
 `Component/Feature: Issue description (closes #9999)`
 
-Please read our [Coding Standards](/slacgismo/TESS/wiki/Coding-Standards/wiki/Coding-Standards) here. 
+Please read our [Coding Standards](Coding-Standards) here. 
 
 ### Contributor Licence Agreement 
 We require outside contributors to sign a Contributor license agreement (or CLA) before we can merge their pull requests. You can find more information on the topic [here](cla).
